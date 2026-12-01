@@ -355,11 +355,14 @@
 
       - date:           Sun 12/06
         topics:         '<i class="muted">Programming Challenges</i>'
+        assignments:
+          - Challenge 22
+          - Challenge 23
 
 - name:   "Coding Interviews"
   days:
       - date:           Mon 11/07
-        topics:         ''
+        topics:         2nd Chance Contest B
         items:
           - name:       Interview 02
 
