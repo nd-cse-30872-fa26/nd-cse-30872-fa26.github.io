@@ -352,6 +352,7 @@
         topics:         TBD
         items:
           - name:       Interview 02
+            link:       interview02.html
 
       - date:           Sun 12/06
         topics:         '<i class="muted">Programming Challenges</i>'
@@ -365,8 +366,10 @@
         topics:         2nd Chance Contest B
         items:
           - name:       Interview 02
+            link:       interview02.html
 
       - date:           Mon 11/09
         topics:         ''
         items:
           - name:       Interview 02
+            link:       interview02.html
